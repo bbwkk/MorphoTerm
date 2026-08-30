@@ -5,18 +5,75 @@
   package.json and the latest GitHub Release.
 -->
 
-# MorphoTerm
-
 <p align="center">
   <img src="assets/morphoterm-icon.png" alt="MorphoTerm application icon" width="160">
 </p>
 
-[![Version](https://img.shields.io/badge/version-0.4.0-7c3aed)](https://github.com/bbwkk/MorphoTerm/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/bbwkk/MorphoTerm/total)](https://github.com/bbwkk/MorphoTerm/releases)
-[![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-2563eb)](https://github.com/bbwkk/MorphoTerm/releases)
-[![Source](https://img.shields.io/badge/source-private-gray)](#source-code)
+<h1 align="center">MorphoTerm</h1>
 
-**English** · [Русский](#русский)
+<p align="center">
+  <strong>A cross-platform workspace for terminals, remote desktops and files.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/bbwkk/MorphoTerm/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/bbwkk/MorphoTerm?include_prereleases&sort=semver&style=for-the-badge&label=release&color=7c3aed"></a>
+  <a href="https://github.com/bbwkk/MorphoTerm/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/bbwkk/MorphoTerm/total?style=for-the-badge&color=2563eb"></a>
+  <a href="https://github.com/bbwkk/MorphoTerm/releases/latest"><img alt="Latest release date" src="https://img.shields.io/github/release-date/bbwkk/MorphoTerm?style=for-the-badge&color=0891b2"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/bbwkk/MorphoTerm/releases"><img alt="macOS" src="https://img.shields.io/badge/macOS-Apple_Silicon_%7C_Intel-111827?style=flat-square&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/bbwkk/MorphoTerm/releases"><img alt="Windows" src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&logo=windows11&logoColor=white"></a>
+  <a href="https://github.com/bbwkk/MorphoTerm/releases"><img alt="Linux" src="https://img.shields.io/badge/Linux-AppImage_%7C_DEB-FCC624?style=flat-square&logo=linux&logoColor=111827"></a>
+  <img alt="Architectures" src="https://img.shields.io/badge/architectures-arm64_%7C_x64-475569?style=flat-square">
+</p>
+
+<p align="center">
+  <img alt="Electron 43" src="https://img.shields.io/badge/Electron-43-47848F?style=flat-square&logo=electron&logoColor=white">
+  <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white">
+  <img alt="TypeScript 7" src="https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Vite 8" src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white">
+  <img alt="xterm.js" src="https://img.shields.io/badge/xterm.js-6-111827?style=flat-square">
+</p>
+
+<p align="center">
+  <img alt="SSH" src="https://img.shields.io/badge/SSH-terminal-0f766e?style=flat-square&logo=gnubash&logoColor=white">
+  <img alt="SFTP" src="https://img.shields.io/badge/SFTP-files-0284c7?style=flat-square">
+  <img alt="RDP" src="https://img.shields.io/badge/RDP-desktop-2563eb?style=flat-square&logo=windows11&logoColor=white">
+  <img alt="VNC" src="https://img.shields.io/badge/VNC-desktop-7c3aed?style=flat-square">
+  <img alt="Serial" src="https://img.shields.io/badge/Serial-COM_%7C_TTY-b45309?style=flat-square">
+  <img alt="Mosh" src="https://img.shields.io/badge/Mosh-mobile_shell-16a34a?style=flat-square">
+</p>
+
+<p align="center">
+  <img alt="Telnet" src="https://img.shields.io/badge/Telnet-terminal-475569?style=flat-square">
+  <img alt="FTP" src="https://img.shields.io/badge/FTP-files-475569?style=flat-square">
+  <img alt="AWS S3" src="https://img.shields.io/badge/AWS_S3-browser-FF9900?style=flat-square&logo=amazons3&logoColor=white">
+  <img alt="WSL" src="https://img.shields.io/badge/WSL-terminal-0f172a?style=flat-square&logo=linux&logoColor=white">
+  <img alt="Browser" src="https://img.shields.io/badge/Browser-sandboxed-0891b2?style=flat-square">
+  <img alt="Local files" src="https://img.shields.io/badge/Local_files-browser-334155?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="https://github.com/bbwkk/MorphoTerm/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/bbwkk/MorphoTerm?style=flat-square&logo=github"></a>
+  <img alt="Active development" src="https://img.shields.io/badge/status-active_development-16a34a?style=flat-square">
+  <img alt="English and Russian" src="https://img.shields.io/badge/interface-English_%7C_Русский-f59e0b?style=flat-square">
+  <img alt="Private source" src="https://img.shields.io/badge/source-private-64748b?style=flat-square&logo=github">
+</p>
+
+<p align="center">
+  <a href="https://boosty.to/bbwk/donate"><img alt="Support MorphoTerm on Boosty" src="https://img.shields.io/badge/❤_Support_on_Boosty-f15f2c?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="#download">Download</a> ·
+  <a href="#features-in-050">Features</a> ·
+  <a href="#updates">Updates</a> ·
+  <a href="#security-notes">Security</a> ·
+  <a href="https://github.com/bbwkk/MorphoTerm/issues">Report an issue</a>
+</p>
+
+<p align="center"><strong>English</strong> · <a href="#русский">Русский</a></p>
 
 MorphoTerm is a desktop workspace for local terminals, remote connections and
 file management. It combines persistent tabs, split-screen layouts, saved
@@ -83,7 +140,20 @@ Users who want preview builds can select **Settings → General → Update Chann
 → Pre-release builds**. The updater still offers only versions newer than the
 installed version.
 
-## Features in 0.4.0
+## Features in 0.5.0
+
+<p>
+  <img alt="MultiExec" src="https://img.shields.io/badge/MultiExec-synchronized_input-dc2626?style=flat-square">
+  <img alt="SSH tunnels" src="https://img.shields.io/badge/SSH_tunnels-Local_%7C_Remote_%7C_SOCKS-0f766e?style=flat-square">
+  <img alt="Terminal search" src="https://img.shields.io/badge/Terminal_search-Cmd%2FCtrl%2BF-2563eb?style=flat-square">
+  <img alt="Session logs" src="https://img.shields.io/badge/Session_logs-ANSI_clean-7c3aed?style=flat-square">
+</p>
+
+- MultiExec synchronized input for open SSH and local terminals, with a red
+  safety indicator while broadcasting is enabled.
+- Visual SSH tunnel manager for local, remote and dynamic SOCKS forwarding.
+- Terminal search with next/previous navigation using `Cmd+F` or `Ctrl+F`.
+- Optional readable session logs with ANSI color sequences removed.
 
 - First-launch setup, English/Russian localization and light/dark application themes.
 - A welcome screen with local-terminal actions and six recent saved sessions.
@@ -131,11 +201,6 @@ Rsh and XDMCP traffic is not encrypted; use them only on trusted networks.
 - SSH `known_hosts` verification is not implemented yet. Review this limitation
   before using MorphoTerm for production infrastructure.
 - Never download MorphoTerm binaries from unofficial mirrors.
-
-## Support MorphoTerm
-
-If MorphoTerm is useful to you, you can support its continued development with
-a donation on [Boosty](https://boosty.to/bbwk/donate).
 
 ## Feedback and bug reports
 
@@ -223,7 +288,20 @@ chmod +x MorphoTerm-*.AppImage
 обновлений → Предварительные версии**. Даже в этом канале предлагаются только
 версии новее установленной.
 
-## Возможности версии 0.4.0
+## Возможности версии 0.5.0
+
+<p>
+  <img alt="MultiExec" src="https://img.shields.io/badge/MultiExec-synchronized_input-dc2626?style=flat-square">
+  <img alt="SSH-туннели" src="https://img.shields.io/badge/SSH_tunnels-Local_%7C_Remote_%7C_SOCKS-0f766e?style=flat-square">
+  <img alt="Поиск в терминале" src="https://img.shields.io/badge/Terminal_search-Cmd%2FCtrl%2BF-2563eb?style=flat-square">
+  <img alt="Логи сессий" src="https://img.shields.io/badge/Session_logs-ANSI_clean-7c3aed?style=flat-square">
+</p>
+
+- MultiExec для синхронного ввода в открытые SSH- и локальные терминалы с
+  красной индикацией активного режима.
+- Визуальный менеджер локальных, удалённых и динамических SOCKS-туннелей SSH.
+- Поиск по терминалу с переходом между совпадениями через `Cmd+F` или `Ctrl+F`.
+- Опциональные читаемые логи с удалением цветовых ANSI-последовательностей.
 
 - Настройка при первом запуске, русский/английский и светлая/тёмная темы.
 - Приветственный экран с запуском локального терминала и 6 недавними сессиями.
@@ -272,11 +350,6 @@ Rsh и XDMCP не шифруют трафик; используйте их то�
 - Проверка SSH-серверов через `known_hosts` пока не реализована. Учитывайте это
   перед использованием MorphoTerm в production-инфраструктуре.
 - Не скачивайте сборки MorphoTerm с неофициальных зеркал.
-
-## Поддержать MorphoTerm
-
-Если MorphoTerm оказался вам полезен, вы можете поддержать дальнейшую
-разработку пожертвованием на [Boosty](https://boosty.to/bbwk/donate).
 
 ## Обратная связь и ошибки
 
