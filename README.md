@@ -1,6 +1,17 @@
+<!--
+  Release-only README for the public MorphoTerm repository.
+  Copy this file there as README.md together with assets/morphoterm-icon.png.
+  Keep the version, feature list and release asset names in sync with
+  package.json and the latest GitHub Release.
+-->
+
 # MorphoTerm
 
-[![Version](https://img.shields.io/badge/version-0.3.0-7c3aed)](https://github.com/bbwkk/MorphoTerm/releases/latest)
+<p align="center">
+  <img src="assets/morphoterm-icon.png" alt="MorphoTerm application icon" width="160">
+</p>
+
+[![Version](https://img.shields.io/badge/version-0.4.0-7c3aed)](https://github.com/bbwkk/MorphoTerm/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/bbwkk/MorphoTerm/total)](https://github.com/bbwkk/MorphoTerm/releases)
 [![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-2563eb)](https://github.com/bbwkk/MorphoTerm/releases)
 [![Source](https://img.shields.io/badge/source-private-gray)](#source-code)
@@ -13,7 +24,8 @@ sessions, graphical remote desktops, quick commands and resource monitoring in
 one application.
 
 > This is the public distribution repository. It contains release binaries,
-> release notes and issue tracking;
+> release notes and issue tracking; the application source code is developed in
+> a private repository.
 
 ## Download
 
@@ -60,7 +72,24 @@ chmod +x MorphoTerm-*.AppImage
 ./MorphoTerm-*.AppImage
 ```
 
-## Features in 0.3.0
+## Updates
+
+MorphoTerm checks official GitHub Releases after launch and periodically while
+it is running. You can disable this under **Settings → General → Automatically
+check for updates**, or start a manual check with **Check for Updates**.
+Updates are downloaded only after confirmation. The Windows portable build
+must be updated manually. Automatic checks use the stable channel by default.
+Users who want preview builds can select **Settings → General → Update Channel
+→ Pre-release builds**. The updater still offers only versions newer than the
+installed version.
+
+## Features in 0.4.0
+
+- First-launch setup, English/Russian localization and light/dark application themes.
+- A welcome screen with local-terminal actions and six recent saved sessions.
+- Configurable terminal typography, wrap mode and keyboard shortcuts.
+- Native adaptive icon appearances on macOS Tahoe.
+- Optional automatic update checks through official GitHub Releases.
 
 - Local shells: `zsh`, `bash`, `sh`, PowerShell and `cmd`.
 - SSH with password and RSA/ED25519/PEM key authentication.
@@ -70,6 +99,8 @@ chmod +x MorphoTerm-*.AppImage
 - Serial terminals with automatic port discovery.
 - WSL sessions on Windows.
 - Mosh sessions through a locally installed `mosh` client.
+- Rsh sessions through a locally installed `rsh` client.
+- XDMCP launch through the operating system's X server.
 - Sandboxed Browser sessions.
 - Local filesystem and AWS S3 browsers.
 - File creation, deletion, upload and download operations.
@@ -79,13 +110,14 @@ chmod +x MorphoTerm-*.AppImage
 - SSH CPU, RAM, disk, network and disk-I/O metrics.
 - Quick-command macros and terminal themes.
 
-Rsh and Xdmcp are visible as planned protocol placeholders and are not yet
-implemented.
+XDMCP requires XQuartz on macOS, X.Org on Linux, or Xming/VcXsrv on Windows.
+Rsh and XDMCP traffic is not encrypted; use them only on trusted networks.
 
 ## Additional requirements
 
 - Mosh sessions require the `mosh` command to be installed and available in
   `PATH` on macOS or Linux.
+- Rsh sessions require the `rsh` command to be installed and available in `PATH`.
 - WSL sessions are available only on Windows with WSL installed.
 - Remote services and cloud storage require credentials supplied by the user.
 
@@ -99,6 +131,11 @@ implemented.
 - SSH `known_hosts` verification is not implemented yet. Review this limitation
   before using MorphoTerm for production infrastructure.
 - Never download MorphoTerm binaries from unofficial mirrors.
+
+## Support MorphoTerm
+
+If MorphoTerm is useful to you, you can support its continued development with
+a donation on [Boosty](https://boosty.to/bbwk/donate).
 
 ## Feedback and bug reports
 
@@ -175,7 +212,24 @@ chmod +x MorphoTerm-*.AppImage
 ./MorphoTerm-*.AppImage
 ```
 
-## Возможности версии 0.3.0
+## Обновления
+
+После запуска MorphoTerm периодически проверяет официальные GitHub Releases.
+Проверку можно отключить в **Настройки → Основные → Автоматически проверять
+обновления** или запустить вручную кнопкой **Проверить обновления**. Загрузка
+начинается только после подтверждения пользователя. Portable-сборку Windows
+необходимо обновлять вручную. По умолчанию используется стабильный канал.
+Для получения тестовых сборок выберите **Настройки → Основные → Канал
+обновлений → Предварительные версии**. Даже в этом канале предлагаются только
+версии новее установленной.
+
+## Возможности версии 0.4.0
+
+- Настройка при первом запуске, русский/английский и светлая/тёмная темы.
+- Приветственный экран с запуском локального терминала и 6 недавними сессиями.
+- Настройка типографики терминала, переноса строк и горячих клавиш.
+- Нативные адаптивные варианты иконки для macOS Tahoe.
+- Отключаемая автоматическая проверка обновлений через официальные GitHub Releases.
 
 - Локальные оболочки: `zsh`, `bash`, `sh`, PowerShell и `cmd`.
 - SSH-аутентификация по паролю и ключам RSA/ED25519/PEM.
@@ -185,6 +239,8 @@ chmod +x MorphoTerm-*.AppImage
 - Serial-терминалы с автоматическим поиском портов.
 - WSL-сессии на Windows.
 - Mosh через локально установленный клиент `mosh`.
+- Rsh через локально установленный клиент `rsh`.
+- Запуск XDMCP через системный X-сервер.
 - Изолированные Browser-сессии.
 - Браузеры локальной файловой системы и AWS S3.
 - Создание, удаление, загрузка и скачивание файлов.
@@ -194,12 +250,14 @@ chmod +x MorphoTerm-*.AppImage
 - SSH-метрики CPU, RAM, дисков, сети и дискового I/O.
 - Макросы быстрых команд и темы терминала.
 
-Rsh и Xdmcp отображаются как запланированные протоколы, но пока не реализованы.
+Для XDMCP необходим XQuartz в macOS, X.Org в Linux или Xming/VcXsrv в Windows.
+Rsh и XDMCP не шифруют трафик; используйте их только в доверенных сетях.
 
 ## Дополнительные требования
 
 - Для Mosh требуется команда `mosh`, установленная и доступная в `PATH` на
   macOS или Linux.
+- Для Rsh требуется команда `rsh`, доступная в `PATH`.
 - WSL доступен только на Windows с установленным Windows Subsystem for Linux.
 - Для удалённых сервисов и облачных хранилищ пользователь должен предоставить
   собственные данные подключения.
@@ -214,6 +272,11 @@ Rsh и Xdmcp отображаются как запланированные пр
 - Проверка SSH-серверов через `known_hosts` пока не реализована. Учитывайте это
   перед использованием MorphoTerm в production-инфраструктуре.
 - Не скачивайте сборки MorphoTerm с неофициальных зеркал.
+
+## Поддержать MorphoTerm
+
+Если MorphoTerm оказался вам полезен, вы можете поддержать дальнейшую
+разработку пожертвованием на [Boosty](https://boosty.to/bbwk/donate).
 
 ## Обратная связь и ошибки
 
