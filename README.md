@@ -66,8 +66,9 @@
 </p>
 
 <p align="center">
+  <a href="#community-and-enterprise-editions">Community / Enterprise</a> ·
   <a href="#download">Download</a> ·
-  <a href="#features-in-050">Features</a> ·
+  <a href="#features-in-060">Features</a> ·
   <a href="#updates">Updates</a> ·
   <a href="#security-notes">Security</a> ·
   <a href="https://github.com/bbwkk/MorphoTerm/issues">Report an issue</a>
@@ -79,6 +80,26 @@ MorphoTerm is a desktop workspace for local terminals, remote connections and
 file management. It combines persistent tabs, split-screen layouts, saved
 sessions, graphical remote desktops, quick commands and resource monitoring in
 one application.
+
+## Community and Enterprise editions
+
+MorphoTerm uses a Freemium Open Core model. The Community Edition is free and
+contains the complete day-to-day terminal and connection workflow. An offline
+signed license activates Enterprise Edition without sending the key to an
+activation server.
+
+| Capability | Community Free | Enterprise |
+| --- | ---: | ---: |
+| Simultaneously open sessions | Up to 8 | Unlimited |
+| Saved or active SSH tunnels | Up to 2 | Unlimited |
+| Saved macros | Up to 4 | Unlimited |
+| Company logo and welcome message | — | Included |
+| Local-terminal startup script | — | Included |
+| Password-free master deployment config | — | Included |
+
+License keys are verified locally using a publisher public key. A successfully
+activated key is encrypted by the operating system credential store before it
+is saved. MorphoTerm never stores the signing private key in the application.
 
 > This is the public distribution repository. It contains release binaries,
 > release notes and issue tracking; the application source code is developed in
@@ -140,14 +161,33 @@ Users who want preview builds can select **Settings → General → Update Chann
 → Pre-release builds**. The updater still offers only versions newer than the
 installed version.
 
-## Features in 0.5.0
+## Features in 0.6.0
 
 <p>
   <img alt="MultiExec" src="https://img.shields.io/badge/MultiExec-synchronized_input-dc2626?style=flat-square">
   <img alt="SSH tunnels" src="https://img.shields.io/badge/SSH_tunnels-Local_%7C_Remote_%7C_SOCKS-0f766e?style=flat-square">
   <img alt="Terminal search" src="https://img.shields.io/badge/Terminal_search-Cmd%2FCtrl%2BF-2563eb?style=flat-square">
   <img alt="Session logs" src="https://img.shields.io/badge/Session_logs-ANSI_clean-7c3aed?style=flat-square">
+  <img alt="AI assistant" src="https://img.shields.io/badge/AI-API_only-f59e0b?style=flat-square">
+  <img alt="MCP server" src="https://img.shields.io/badge/MCP-local_HTTP-0f766e?style=flat-square">
 </p>
+
+- API-only AI assistant for OpenAI, Anthropic, Ollama HTTP API and custom
+  OpenAI-compatible providers. MorphoTerm does not download model weights or
+  run local inference.
+- `Cmd+K` / `Ctrl+K` command generation inserts the result for review without
+  executing it, while selected terminal errors can be explained from the
+  context menu.
+- Persistent independent chats with history, Markdown, highlighted code, and
+  review-only insertion into the focused terminal. HTTP and tokenless access
+  both require explicit opt-in in the provider settings.
+- Resizable session, terminal and AI panels remember their visibility and
+  widths. Visible terminals automatically refit while a divider is dragged.
+- Provider, network and timeout failures are shown in the AI chat and always
+  stop its loading indicator.
+- Optional loopback-only MCP server protected by a bearer token for controlled
+  access to sessions, macros, terminal buffers, SSH/SFTP and tunnels.
+- The file sidebar reliably follows the focused session in split-screen mode.
 
 - MultiExec synchronized input for open SSH and local terminals, with a red
   safety indicator while broadcasting is enabled.
@@ -195,6 +235,12 @@ Rsh and XDMCP traffic is not encrypted; use them only on trusted networks.
 
 - Saved SSH passwords and key passphrases are protected by the operating
   system's secure storage instead of being stored as plaintext.
+- AI API keys use the same OS-backed encrypted storage and are never exposed
+  back to the renderer after saving. On Linux, MorphoTerm refuses to persist an
+  API key when Electron can provide only the insecure `basic_text` backend.
+- The optional MCP server listens only on `127.0.0.1`, validates localhost
+  requests and requires its generated bearer token. Treat that token as a
+  password because MCP tools can type commands and modify remote files.
 - Telnet and plain FTP do not encrypt traffic. Prefer SSH/SFTP on untrusted
   networks.
 - Browser sessions allow HTTPS addresses and HTTP loopback addresses only.
@@ -227,6 +273,26 @@ MorphoTerm — десктопное рабочее пространство дл
 удалённых подключений и управления файлами. Приложение объединяет постоянные
 вкладки, split-screen, сохранённые сессии, графические удалённые рабочие столы,
 быстрые команды и мониторинг ресурсов.
+
+## Community и Enterprise
+
+MorphoTerm распространяется по модели Freemium Open Core. Бесплатная редакция
+Community содержит основной рабочий процесс терминала и подключений. Подписанный
+лицензионный ключ активирует Enterprise полностью офлайн, без отправки ключа на
+сервер активации.
+
+| Возможность | Community Free | Enterprise |
+| --- | ---: | ---: |
+| Одновременно открытые сессии | До 8 | Без ограничений |
+| Сохранённые или активные SSH-туннели | До 2 | Без ограничений |
+| Сохранённые макросы | До 4 | Без ограничений |
+| Логотип компании и текст приветствия | — | Включено |
+| Стартовый скрипт локального терминала | — | Включено |
+| Master-конфиг без паролей для развёртывания | — | Включено |
+
+Лицензия проверяется локально встроенным публичным ключом. После успешной
+активации ключ шифруется системным хранилищем учётных данных. Приватный ключ
+подписи никогда не входит в приложение.
 
 > Это публичный репозиторий для распространения приложения. Здесь публикуются
 > готовые сборки, описания релизов и принимаются сообщения об ошибках. Исходный
@@ -288,14 +354,32 @@ chmod +x MorphoTerm-*.AppImage
 обновлений → Предварительные версии**. Даже в этом канале предлагаются только
 версии новее установленной.
 
-## Возможности версии 0.5.0
+## Возможности версии 0.6.0
 
 <p>
   <img alt="MultiExec" src="https://img.shields.io/badge/MultiExec-synchronized_input-dc2626?style=flat-square">
   <img alt="SSH-туннели" src="https://img.shields.io/badge/SSH_tunnels-Local_%7C_Remote_%7C_SOCKS-0f766e?style=flat-square">
   <img alt="Поиск в терминале" src="https://img.shields.io/badge/Terminal_search-Cmd%2FCtrl%2BF-2563eb?style=flat-square">
   <img alt="Логи сессий" src="https://img.shields.io/badge/Session_logs-ANSI_clean-7c3aed?style=flat-square">
+  <img alt="ИИ-помощник" src="https://img.shields.io/badge/AI-API_only-f59e0b?style=flat-square">
+  <img alt="MCP-сервер" src="https://img.shields.io/badge/MCP-local_HTTP-0f766e?style=flat-square">
 </p>
+
+- ИИ-помощник для OpenAI, Anthropic, HTTP API Ollama и произвольных
+  OpenAI-совместимых провайдеров. MorphoTerm не скачивает веса моделей и не
+  запускает локальный инференс.
+- Генерация команд через `Cmd+K` / `Ctrl+K` вставляет результат для проверки,
+  но не выполняет его; выделенные ошибки можно объяснить через контекстное меню.
+- Независимые ИИ-чаты с постоянной историей, Markdown, подсветкой кода и
+  безопасной вставкой в активный терминал. HTTP и доступ без токена включаются
+  только явно в настройках провайдера.
+- Левая, терминальная и AI-панели изменяются перетаскиванием границ;
+  их видимость и ширина восстанавливаются после перезапуска.
+- Ошибки провайдера, сети и таймауты видны в AI-чате и всегда снимают
+  индикатор ожидания.
+- Опциональный MCP-сервер только на loopback, защищённый bearer-токеном, для
+  сессий, макросов, терминальных буферов, SSH/SFTP и туннелей.
+- Файловая панель в split-screen надёжно следует за выбранной сессией.
 
 - MultiExec для синхронного ввода в открытые SSH- и локальные терминалы с
   красной индикацией активного режима.
@@ -344,6 +428,12 @@ Rsh и XDMCP не шифруют трафик; используйте их то�
 
 - Сохранённые SSH-пароли и passphrase ключей защищаются безопасным хранилищем
   операционной системы и не записываются открытым текстом.
+- API-ключи ИИ используют то же зашифрованное хранилище ОС и после сохранения
+  не передаются обратно в Renderer. В Linux MorphoTerm откажется сохранять ключ,
+  если Electron предоставляет только небезопасный backend `basic_text`.
+- Опциональный MCP-сервер слушает только `127.0.0.1`, проверяет localhost-запросы
+  и требует сгенерированный bearer-токен. Храните его как пароль: MCP-инструменты
+  могут вводить команды и изменять удалённые файлы.
 - Telnet и обычный FTP не шифруют трафик. В недоверенных сетях используйте
   SSH/SFTP.
 - Browser-сессии разрешают HTTPS-адреса и HTTP только на loopback-адресах.
